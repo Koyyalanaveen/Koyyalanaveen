@@ -1,62 +1,103 @@
-# Naveen Koyyala
-
-Supply chain and procurement analytics | SQL, Power BI, Excel, Python | SAP MM
-
-I'm an electronics engineer (B.Tech ECE, MLR Institute of Technology, 2026) moving into supply chain and procurement analytics. I work as a Graduate Engineer Trainee at a waste-to-energy plant in Hyderabad. Outside work I build dashboards that answer questions buyers and planners ask: which suppliers miss delivery dates, and which products move slowly. I'm learning SAP MM to connect that analysis to how ERP systems handle purchasing and inventory.
-
-I'm looking for entry-level and graduate trainee roles in procurement, supply chain and inventory analytics, in Hyderabad or remote.
-
-## Focus areas
-
-Procure-to-pay (P2P), purchase order and spend analysis, supplier performance and vendor evaluation, inventory and demand analytics, KPI and MIS reporting.
-
-## Supply chain and procurement projects
-
-- [Procurement and supplier performance dashboard](https://github.com/Koyyalanaveen/Procurement-Analytics-Dashboard): 777 purchase orders, 5 suppliers and 5 categories (public Kaggle dataset, Jan 2022 to Jan 2024). On-time delivery came out at 72.1%, and Delta_Logistics was the weakest supplier (70.2% on time, 10.83% defect rate). Built in Power BI with DAX and Power Query, plus a 30-query SQL case study using CTEs and window functions.
-- [Inventory and demand dashboard](https://github.com/Koyyalanaveen/Inventory-demand-dashboard): 108 transactions across 9 products and 4 regions in 2023 (sample Kaggle dataset). Excel with 7 pivot tables, 4 slicers and 12+ charts. Average stock turnover was 0.90.
-- [E-commerce sales and support analytics](https://github.com/Koyyalanaveen/ecommerce-sales-support-analytics): a synthetic dataset of 6 CSV files that I generated. Python, MySQL and Power BI across sales, returns (about 17%), delivery delays and support tickets. Tickets are tagged by keyword rules, not a machine learning model.
-- [Data cleaning and quality audit app](https://github.com/Koyyalanaveen/AI-Data-Cleaning-Quality-Audit-Assistant): a Streamlit app. Upload a CSV and it checks missing values, duplicates, invalid dates, negatives and outliers, gives a quality score, and exports a cleaned file and an audit report. Rule-based, no machine learning.
-
-## Other analytics projects
-
-- [Mutual fund analytics dashboard](https://github.com/Koyyalanaveen/Mutual-fund-analytics-dashboard): 20 funds across equity, debt and hybrid categories, Q1 2020 to Q1 2025. CAGR, Sharpe ratio, alpha, beta and expense ratio impact in Excel, Power Query, DAX and Power BI.
-- [Portfolio optimization tool](https://github.com/Koyyalanaveen/portfolio-optimization-tool): 18 stocks over 60 months, stored in MySQL. Excel Solver maximizes the Sharpe ratio with a 30% cap per stock, and a Monte Carlo run covers 1,000 simulations.
-- [Traffic monitoring and automatic challan system](https://github.com/Koyyalanaveen/AI-Traffic-Monitoring-Automatic-Challan-System): my B.Tech major project. YOLOv8, OpenCV, OCR, Flask and MySQL.
-
-## Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=flat&logo=microsoftexcel&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![SAP MM](https://img.shields.io/badge/SAP%20MM-0FAAFF?style=flat&logo=sap&logoColor=white)
-
-Power BI (DAX, Power Query), SQL and MySQL, Excel (pivot tables, INDEX/MATCH, SUMIFS, Solver), Python (pandas, NumPy), Streamlit, Jupyter, Git and GitHub.
-
-## Certifications
-
-- SQL Intermediate, HackerRank
-- Excel Basics for Data Analysis, IBM / Coursera
-- Data Visualization and Dashboards with Excel and Cognos, IBM / Coursera
-- Power BI Workshop, OfficeMaster
-- Python Essentials 1 and 2, Cisco / OpenEDG (May 2026)
-- YUVA AI For All, TCS iON / IndiaAI
-
-## Learning now
-
-SAP MM (purchasing, material master data, purchase orders, goods receipts, inventory management and invoice verification), Excel VBA and reporting automation, and Matplotlib and Seaborn.
-
-## Contact
-
-Hyderabad, India. Open to Hyderabad-based and remote roles.
-
+Hi, I'm Naveen Koyyala 👋
+Supply Chain & Procurement Analytics | Data Analyst | SQL · Power BI · Excel · Python | Learning SAP S/4HANA MM
+I'm a B.Tech Electronics and Communication Engineering graduate from MLR Institute of Technology, Hyderabad, with a strong interest in Supply Chain Management, Procurement Analytics, Business Intelligence, and ERP systems.
+I build practical analytics projects focused on procurement performance, inventory management, supplier evaluation, e-commerce operations, and business reporting.
+Currently, I'm learning SAP S/4HANA Materials Management (MM) to understand how ERP systems support purchasing, inventory management, and end-to-end Procure-to-Pay processes.
+My goal is to combine business process knowledge, data analytics, and ERP understanding to turn raw business data into meaningful insights and better decisions.
+🎯 Domain Focus
+Supply Chain Management & Analytics
+Procurement & Procure-to-Pay (P2P)
+Purchase Order & Spend Analysis
+Supplier Performance & Vendor Evaluation
+Inventory Management & Demand Analytics
+Business Intelligence & MIS Reporting
+SAP S/4HANA Materials Management (Currently Learning)
+🛠️ Technical Skills
+Data Analysis & Programming
+� � � � �
+Business Intelligence & Visualization
+� � � � �
+Tools & Platforms
+� � � �
+ERP -- Currently Learning
+�
+📊 Featured Projects
+1. Procurement & Supplier Performance Analytics
+View Project
+Analysed 777 purchase orders across 5 suppliers.
+Evaluated procurement spend, supplier delivery performance, defect rates, and purchasing patterns.
+Developed interactive dashboards to support supplier evaluation and procurement decision-making.
+Explored potential cost-saving opportunities through procurement analysis.
+Tools: SQL, Excel, Power Query, Power BI, DAX
+2. Inventory & Demand Analytics Dashboard
+View Project
+Developed an interactive dashboard to monitor inventory levels and sales trends.
+Analysed product performance and stock movement.
+Incorporated reorder-related indicators to support inventory monitoring.
+Tools: Advanced Excel, Excel Dashboards
+3. E-Commerce Sales & Customer Support Analytics
+View Project
+Analysed sales performance, returns, delivery delays, and customer support operations.
+Explored business KPIs across sales and customer service.
+Implemented AI-style ticket categorisation to support customer support analysis.
+Tools: Python, SQL, Power BI, Pandas
+4. AI Data Cleaning & Quality Audit Assistant
+View Project
+Developed a Streamlit-based application for CSV data profiling and quality assessment.
+Implemented data validation and business rule checks.
+Enabled users to review data quality and export cleaned datasets.
+Tools: Python, Pandas, Streamlit
+5. Mutual Fund Performance Analytics Dashboard
+View Project
+Analysed 20 mutual funds across Equity, Debt, and Hybrid categories.
+Evaluated performance using CAGR, Sharpe Ratio, Alpha, and Beta.
+Built visual reports to compare fund performance and risk indicators.
+Tools: Excel, Power Query, Power BI, DAX
+6. Portfolio Optimization & Risk Analysis
+View Project
+Conducted risk-return analysis across an 18-stock portfolio.
+Explored portfolio allocation using Excel Solver and Monte Carlo simulation.
+Evaluated diversification, correlation, and risk-adjusted performance.
+Tools: Python, Pandas, NumPy, Excel, Power BI
+Additional Project
+AI-Based Smart Traffic Monitoring & Automatic Challan System
+View Project
+B.Tech major project involving computer vision-based traffic violation detection and number plate recognition using OCR. IEEE paper submitted.
+Tools: Python, YOLOv8, OpenCV, Flask, MySQL
+💡 What I Can Do
+Analyse procurement spend, purchase orders, and supplier performance.
+Evaluate inventory trends and demand patterns through dashboards.
+Write SQL queries for data extraction, aggregation, and business analysis.
+Build interactive Power BI dashboards using DAX and Power Query.
+Develop Excel-based business reports, KPI trackers, and analytical models.
+Clean, validate, and transform datasets for reporting.
+Develop lightweight data analysis applications using Python and Streamlit.
+📜 Certifications
+SQL Intermediate -- HackerRank
+Excel Basics for Data Analysis -- IBM / Coursera
+Data Visualization & Dashboards with Excel and Cognos -- IBM / Coursera
+Power BI Workshop -- OfficeMaster
+Python Essentials 1 & 2 -- Cisco / OpenEDG
+YUVA AI For All -- TCS iON / IndiaAI
+📚 Currently Learning
+SAP S/4HANA MM: Material Master, Purchasing, Purchase Orders, Goods Receipt, and Invoice Verification.
+Supply Chain Management: End-to-End SCM, SCOR, Procurement, and Inventory Management.
+Data Analytics: SQL, Python, and business data analysis.
+Business Intelligence: Power BI, DAX, Power Query, and reporting automation.
+Excel Automation: VBA and advanced reporting techniques.
+🚀 Career Interests
+Supply Chain Analyst
+Procurement Analyst
+Inventory Analyst
+SCM / Procurement Analytics
+SAP MM Trainee / Functional Associate
+P2P Process Associate
+Data Analyst
+MIS & BI Reporting Analyst
+Open to entry-level opportunities, graduate trainee roles, and relevant collaborations across Hyderabad, India, and remote locations.
+📬 Connect With Me
+Location: Hyderabad, India | Open to Pan-India opportunities
 Email: koyyalanaveen566@gmail.com
-LinkedIn: https://www.linkedin.com/in/naveen-koyyala
+LinkedIn: Naveen Koyyala
+GitHub: Koyyalanaveen
+I believe in continuous learning, practical projects, and using data to solve real-world business problems. Let's connect and learn together!
