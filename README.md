@@ -85,7 +85,6 @@ My goal is to combine business process knowledge, data analytics, and ERP unders
 
 - Analysed sales performance, returns, delivery delays, and customer support operations.
 - Explored business KPIs across sales and customer service.
-- Implemented AI-style ticket categorisation to support customer support analysis.
 
 **Tools:** Python, SQL, Power BI, Pandas
 
