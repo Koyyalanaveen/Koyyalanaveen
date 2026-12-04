@@ -88,7 +88,7 @@ My goal is to combine business process knowledge, data analytics, and ERP unders
 
 **Tools:** Python, SQL, Power BI, Pandas
 
-### 4. AI Data Cleaning & Quality Audit Assistant
+### 4. Data Cleaning & Quality Audit Assistant
 
 [View Project](https://github.com/Koyyalanaveen/AI-Data-Cleaning-Quality-Audit-Assistant)
 
