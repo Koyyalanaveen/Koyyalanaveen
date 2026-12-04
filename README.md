@@ -41,7 +41,7 @@ I am currently learning **SAP S/4HANA Materials Management (MM)** to understand 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 **ERP (Learning)**  
-![SAP S4HANA MM](https://img.shields.io/badge/SAP_S4HANA_MM-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+![SAP S/4HANA MM](https://img.shields.io/static/v1?label=&message=SAP%20S/4HANA%20MM&color=0FAAFF&style=for-the-badge&logo=sap&logoColor=white)
 
 ---
 
