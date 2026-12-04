@@ -10,6 +10,14 @@ I am currently learning **SAP S/4HANA Materials Management (MM)** to understand 
 
 ---
 
+## 💼 Current Role
+**Graduate Engineer Trainee (GET), Control & Instrumentation (C&I)**  
+*Dundigal Waste 2 Energy Pvt. Ltd. | Projects, Municipal Solid Waste SBU | Hyderabad*
+- Working at an RDF-based municipal solid waste plant (1 x 800 TPD, 14.5 MW).
+- Building my analytics and supply chain skills alongside this role.
+
+---
+
 ## 🎯 Domain Focus
 - Supply Chain Management & Analytics
 - Procurement & Procure-to-Pay (P2P)
@@ -40,8 +48,8 @@ I am currently learning **SAP S/4HANA Materials Management (MM)** to understand 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-**ERP (Learning)**  
-![SAP S4HANA MM](https://img.shields.io/badge/SAP_S4HANA_MM-0FAAFF?style=for-the-badge)
+**ERP: Learning**  
+![SAP S4HANA MM](https://img.shields.io/badge/SAP_S4HANA_MM-0FAAFF?style=for-the-badge&logo=sap&logoColor=white&v=2)
 
 ---
 
