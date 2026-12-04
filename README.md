@@ -157,7 +157,6 @@ B.Tech major project involving computer vision-based traffic violation detection
 
 - **SAP S/4HANA MM:** Material Master, Purchasing, Purchase Orders, Goods Receipt, and Invoice Verification.
 - **Supply Chain Management:** End-to-End SCM, SCOR, Procurement, and Inventory Management.
-- **Data Analytics:** SQL, Python, and business data analysis.
 - **Business Intelligence:** Power BI, DAX, Power Query, and reporting automation.
 - **Excel Automation:** VBA and advanced reporting techniques.
 
